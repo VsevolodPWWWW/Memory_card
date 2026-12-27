@@ -3,6 +3,8 @@ from random import shuffle, randint
 from PyQt5.QtCore import Qt
 from PyQt5.QtWidgets import QApplication, QWidget, QPushButton, QHBoxLayout, QVBoxLayout, QLabel, QMessageBox, QRadioButton, QGroupBox , QButtonGroup
 
+#Вау_это_коммнетарий
+
 #создание приложения и главного окна
 app = QApplication([])
 main_win = QWidget()
